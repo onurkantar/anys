@@ -106,3 +106,6 @@ Frontend uygulaması, dinamik bir API çağırmak yerine, doğrudan https://[CDN
 |   |-- /importer.ts            # Dosyaları okuyup DB'ye yazan script
 |   |-- /pre-renderer.ts        # Diff'leri hesaplayıp JSON oluşturan script
 |-- package.json                # Proje ana yapılandırma dosyası
+
+6. Paket Yönetimi Kuralları
+pnpm workspaces kullanılarak tüm paket yönetimi işlemleri gerçekleştirilmelidir. Bu, projenin tutarlı bir geliştirme ortamı sağlar ve paket bağımlılıklarının yönetimini kolaylaştırır.
